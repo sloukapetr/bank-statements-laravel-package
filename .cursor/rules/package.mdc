@@ -1,0 +1,9 @@
+---
+description: Pravidla pro vývoj balíčku sloukapetr/bank-statements-laravel-package (parsery GPC, CAMT.053, MT940)
+globs: src/**,config/**,tests/**,README.md,CHANGELOG.md,composer.json
+alwaysApply: true
+---
+
+Pravidla: @.ai/rules/package.md
+Formáty a zdroje: @.ai/specs/formats/README.md
+Přehled úkolů: @.ai/tasks/README.md
