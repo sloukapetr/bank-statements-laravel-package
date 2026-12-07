@@ -1,0 +1,69 @@
+{
+    "name": "sloukapetr/bank-statements-laravel-package",
+    "description": "Czech bank statement parsers (GPC/ABO, CAMT.053, MT940) for sloukapetr/bank-core-laravel-package.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "bank",
+        "statements",
+        "gpc",
+        "abo",
+        "camt053",
+        "mt940",
+        "fio"
+    ],
+    "homepage": "https://github.com/sloukapetr/bank-statements-laravel-package",
+    "support": {
+        "issues": "https://github.com/sloukapetr/bank-statements-laravel-package/issues",
+        "source": "https://github.com/sloukapetr/bank-statements-laravel-package"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../bank-core-laravel-package",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "ext-dom": "*",
+        "ext-iconv": "*",
+        "ext-libxml": "*",
+        "ext-mbstring": "*",
+        "illuminate/support": "^13.0",
+        "sloukapetr/bank-core-laravel-package": "dev-main"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.0",
+        "orchestra/testbench": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SloukaPetr\\BankStatements\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SloukaPetr\\BankStatements\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SloukaPetr\\BankStatements\\BankStatementsServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "lint": "vendor/bin/pint"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.02">
+  <BkToCstmrStmt>
+    <GrpHdr><MsgId>DOC-2026-01</MsgId></GrpHdr>
+    <Stmt>
+      <Id>STMT-1</Id>
+      <ElctrncSeqNb>1</ElctrncSeqNb>
+      <LglSeqNb>1</LglSeqNb>
+      <FrToDt><FrDtTm>2026-01-01T00:00:00</FrDtTm><ToDtTm>2026-01-15T00:00:00</ToDtTm></FrToDt>
+      <Acct><Id><IBAN>CZ8120100000002000000018</IBAN></Id><Ccy>CZK</Ccy></Acct>
+      <Bal><Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp><Amt Ccy="CZK">1000.00</Amt><CdtDbtInd>CRDT</CdtDbtInd></Bal>
+      <Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="CZK">1100.00</Amt><CdtDbtInd>CRDT</CdtDbtInd></Bal>
+      <TxsSummry>
+        <TtlCdtNtries><NbOfNtries>1</NbOfNtries><Sum>100.00</Sum></TtlCdtNtries>
+        <TtlDbtNtries><NbOfNtries>0</NbOfNtries><Sum>0.00</Sum></TtlDbtNtries>
+      </TxsSummry>
+      <Ntry>
+        <Amt Ccy="CZK">100.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-01-10</Dt></BookgDt>
+        <ValDt><Dt>2026-01-10</Dt></ValDt>
+        <AcctSvcrRef>REF-A</AcctSvcrRef>
+        <BkTxCd><Prtry><Cd>INCOMING</Cd><Issr>CBA</Issr></Prtry></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <RltdPties><Dbtr><Nm>Firma A s.r.o.</Nm></Dbtr><DbtrAcct><Id><IBAN>CZ1801000000001000000005</IBAN></Id></DbtrAcct></RltdPties>
+            <RmtInf><Ustrd>Platba 1</Ustrd><Strd><CdtrRefInf><Ref>VS:1234567890</Ref></CdtrRefInf></Strd><Strd><CdtrRefInf><Ref>KS:0558</Ref></CdtrRefInf></Strd></RmtInf>
+          </TxDtls>
+          
+        </NtryDtls>
+      </Ntry>
+    </Stmt>
+    <Stmt>
+      <Id>STMT-2</Id>
+      <ElctrncSeqNb>2</ElctrncSeqNb>
+      <LglSeqNb>2</LglSeqNb>
+      <FrToDt><FrDtTm>2026-01-16T00:00:00</FrDtTm><ToDtTm>2026-01-31T00:00:00</ToDtTm></FrToDt>
+      <Acct><Id><IBAN>CZ8120100000002000000018</IBAN></Id><Ccy>CZK</Ccy></Acct>
+      <Bal><Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp><Amt Ccy="CZK">1100.00</Amt><CdtDbtInd>CRDT</CdtDbtInd></Bal>
+      <Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="CZK">1000.00</Amt><CdtDbtInd>CRDT</CdtDbtInd></Bal>
+      <TxsSummry>
+        <TtlCdtNtries><NbOfNtries>0</NbOfNtries><Sum>0.00</Sum></TtlCdtNtries>
+        <TtlDbtNtries><NbOfNtries>1</NbOfNtries><Sum>100.00</Sum></TtlDbtNtries>
+      </TxsSummry>
+      <Ntry>
+        <Amt Ccy="CZK">100.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-01-20</Dt></BookgDt>
+        <ValDt><Dt>2026-01-20</Dt></ValDt>
+        <AcctSvcrRef>REF-B</AcctSvcrRef>
+        <BkTxCd><Prtry><Cd>CARD</Cd><Issr>CBA</Issr></Prtry></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <RltdPties><Cdtr><Nm>Firma A s.r.o.</Nm></Cdtr><CdtrAcct><Id><IBAN>CZ1801000000001000000005</IBAN></Id></CdtrAcct></RltdPties>
+            <RmtInf><Ustrd>Platba 1</Ustrd><Strd><CdtrRefInf><Ref>VS:987654</Ref></CdtrRefInf></Strd><Strd><CdtrRefInf><Ref>KS:0308</Ref></CdtrRefInf></Strd></RmtInf>
+          </TxDtls>
+          
+        </NtryDtls>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>

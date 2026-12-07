@@ -8,11 +8,11 @@ Stavy: `todo` · `doing` · `done` · `blocked`
 
 | # | Úkol | Stav |
 |---|------|------|
-| 001 | Kostra repa, závislost na `bank-core-laravel-package`, dokumentace formátů, anonymizace vzorků | blocked (čeká na `bank-core-laravel-package` 1.0.0 a vzorky od Petra) |
-| 002 | GPC (ABO) parser | todo (po 001) |
-| 003 | CAMT.053 parser | todo (po 001) |
-| 004 | MT940 parser | todo (po 001) |
-| 005 | Autodetekce, registrace do jádra, kontrola na všech vzorcích | todo (po 002–004) |
-| 006 | Vydání 1.0.0 | todo (po 005) |
+| 001 | Kostra repa, závislost na `bank-core-laravel-package`, dokumentace formátů, anonymizace vzorků | done |
+| 002 | GPC (ABO) parser | done |
+| 003 | CAMT.053 parser | done |
+| 004 | MT940 parser | done |
+| 005 | Autodetekce, registrace do jádra, kontrola na všech vzorcích | done |
+| 006 | Vydání 1.0.0 | done |
 
 Pořadí: 001 → 002, 003, 004 (libovolně) → 005 → 006.

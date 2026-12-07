@@ -1,0 +1,68 @@
+{
+    "statements": [
+        {
+            "number": "1",
+            "from": "2026-01-01",
+            "to": "2026-01-15",
+            "accountNumber": "2000000018",
+            "bankCode": "2010",
+            "iban": "CZ8120100000002000000018",
+            "currency": "CZK",
+            "openingMinor": 100000,
+            "closingMinor": 110000,
+            "creditsMinor": 10000,
+            "debitsMinor": 0,
+            "transactionCount": 1,
+            "transactions": [
+                {
+                    "index": 0,
+                    "amountMinor": 10000,
+                    "direction": "credit",
+                    "isReversal": false,
+                    "externalId": "9000000010",
+                    "variableSymbol": "1234567890",
+                    "constantSymbol": "558",
+                    "counterAccountNumber": "1000000005",
+                    "counterBankCode": "0100",
+                    "counterName": "Firma A s.r.o.",
+                    "message": "Platba 1",
+                    "bookedOn": "2026-01-10",
+                    "valueOn": "2026-01-10",
+                    "type": "TP_PRIJEM"
+                }
+            ]
+        },
+        {
+            "number": "2",
+            "from": "2026-01-16",
+            "to": "2026-01-31",
+            "accountNumber": "2000000018",
+            "bankCode": "2010",
+            "iban": "CZ8120100000002000000018",
+            "currency": "CZK",
+            "openingMinor": 110000,
+            "closingMinor": 100000,
+            "creditsMinor": 0,
+            "debitsMinor": 10000,
+            "transactionCount": 1,
+            "transactions": [
+                {
+                    "index": 0,
+                    "amountMinor": -10000,
+                    "direction": "debit",
+                    "isReversal": false,
+                    "externalId": "9000000020",
+                    "variableSymbol": "987654",
+                    "constantSymbol": "308",
+                    "counterAccountNumber": "1000000005",
+                    "counterBankCode": "0100",
+                    "counterName": "Firma A s.r.o.",
+                    "message": "Platba 1",
+                    "bookedOn": "2026-01-20",
+                    "valueOn": "2026-01-20",
+                    "type": "TP_PLATBA_KARTOU"
+                }
+            ]
+        }
+    ]
+}

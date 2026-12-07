@@ -1,0 +1,19 @@
+{
+    "statements": [
+        {
+            "number": "3",
+            "from": "2026-02-01",
+            "to": "2026-02-28",
+            "accountNumber": "2000000018",
+            "bankCode": null,
+            "iban": null,
+            "currency": "CZK",
+            "openingMinor": 0,
+            "closingMinor": 0,
+            "creditsMinor": 0,
+            "debitsMinor": 0,
+            "transactionCount": 0,
+            "transactions": []
+        }
+    ]
+}

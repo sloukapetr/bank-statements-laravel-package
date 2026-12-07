@@ -36,10 +36,26 @@ Všechny do `.ai/samples/<banka>/` (složka je v `.gitignore`). Ideálně **stej
 
 | Banka | Formát | Období | Proč |
 |---|---|---|---|
-| Fio | GPC, ČBA XML (camt.053), SBA XML, STA (MT940), JSON | jeden měsíční výpis (např. říjen 2026) | základ všech tří parserů + porovnání s JSON z API (stejná ID pohybů?). Stáhne skript z úkolu 001 ve `fio-laravel-package` |
-| Fio | GPC | výpis **bez pohybů** (pokud existuje) | hraniční případ |
-| Moneta | GPC (nabízí `ABO_MMB`, `ABO_KB`, `ABO_IPB`), XML (camt.053) | stejný měsíc | druhá banka; dialekty GPC; párovat s JSON výpisem z Moneta API |
+| Moneta | GPC (`ABO_MMB`, `ABO_KB`, `ABO_IPB`), XML (camt.053), PDF | jeden měsíční výpis | **první a zatím jediný reálný vzorek** (Petr nemá účet u Fio, 22. 11. 2026) |
+| Fio | GPC, ČBA XML (camt.053), SBA XML, STA (MT940), JSON | jeden měsíční výpis | až bude token nebo výpis od zákazníka; do té doby fixtures podle dokumentace Fio |
+| Moneta | GPC | výpis **bez pohybů** (pokud existuje) | hraniční případ |
 | KB nebo ČSOB (od zákazníka nebo z jiného tvého účtu) | camt.053 + GPC | jeden měsíc | třetí banka – podle ČBA standardu |
 | jakákoli | MT940 od jiné banky než Fio | jeden měsíc | druhý dialekt `:86:` |
 
 Ve výpisech by mělo být: příchozí a odchozí tuzemská platba s VS, platba kartou, poplatek, ideálně storno a platba v EUR / ze zahraničí. Ke každé bance stačí i PDF výpisu za stejné období (kontrola součtů ručně).
+
+## Ověřeno na vzorcích (7. 12. 2026)
+
+`.ai/samples/` je prázdné (jen prázdná složka `fio/`). Reálný výpis Monety ani Fio v repu není. Fixtures v `tests/fixtures/` jsou **podle dokumentace**, účet `2000000018/2010`, protiúčet `1000000005/0100`. Zdroj: `tests/fixtures/<formát>/README.source.md`.
+
+| Banka | Formát | Zjištění |
+|---|---|---|
+| Fio | GPC | podle dokumentace, kap. 5.3.1.3. Windows-1250, CRLF, věta 128 znaků + CRLF. Kódy 1/2/4/5. Pole KS `0020100558` v příkladu = banka `2010` + KS `0558` (dvě vodící nuly, 4 číslice banky, 4 číslice KS). Znaménko obratu je značka sloupce, číslice jsou absolutní (příklad 195,00 + 1,01 − 1,00 = 195,01). Vlastní kód banky ve větě 074 není. |
+| Fio | CAMT.053 | podle dokumentace, kap. 5.3.1.9, namespace `camt.053.001.02`. Od 6. 4. 2020 symboly `VS:…SS:…KS:…`, dřív `/VS/…/SS/…/KS/…`. Dokument neříká, ve kterém elementu řetězec leží. |
+| ČBA | CAMT.053 | podle standardu 2018, kap. 7.3: `RmtInf/Strd/CdtrRefInf/Ref` začíná `VS:`, `SS:` nebo `KS:`. Dřívější umístění TPS: `EndToEndId`, `InstrId`, `PmtInfId`. |
+| KB | CAMT.053 | PDF potvrzuje `camt.053.001.02` a symboly v `EndToEndId` (`VS…`), `InstrId` (`KS…`), `PmtInfId` (`SS…`). Vlastní fixture KB není. |
+| Fio | MT940 | podle dokumentace, kap. 5.3.1.7. UTF-8, obálka `{1:}{2:}{4:` / `-}`, `:25:` je IBAN, `:86:` má podpole `?` (010 tuzemsko, 020 zahraničí, 030 ostatní). `//` za `:61:` je pohybID. Text u `:62a:` říká „počáteční stav“, příklady ho používají jako konečný. |
+
+Body označené OVĚŘIT výše zůstávají otevřené: žádný reálný vzorek je nepotvrdil. Dokumentace Fio odpovídá na kódování GPC (Windows-1250) a MT940 (UTF-8) a na tvar `:86:`, ale jen jako popis, ne jako soubor z banky.
+
+Chybí v `.ai/specs/formats/`: `xsd/camt.053.001.02.xsd`, `<banka>-gpc.pdf` a `<banka>-mt940.pdf` jiných bank než Fio. PDF Fio, ČBA a KB na disku jsou.

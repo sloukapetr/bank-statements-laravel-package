@@ -2,7 +2,7 @@
 
 Balíček: `sloukapetr/bank-statements-laravel-package`, namespace `SloukaPetr\BankStatements`. Parsery bankovních výpisů **GPC (ABO)**, **CAMT.053** a **MT940 (STA)**. Každý parser vrací `Statement` z jádra `sloukapetr/bank-core-laravel-package`; service provider je zaregistruje do `Bank::parsers()`.
 
-Podpora: PHP `^8.3` (ext-dom, ext-libxml, ext-iconv, ext-mbstring), Laravel 13 (`illuminate/support: ^13.0`, `orchestra/testbench: ^11.0`), `sloukapetr/bank-core-laravel-package: ^1.0`. CI na PHP 8.3 a 8.5. Vydané verze: zatím žádná. SemVer.
+Podpora: PHP `^8.3` (ext-dom, ext-libxml, ext-iconv, ext-mbstring), Laravel 13 (`illuminate/support: ^13.0`, `orchestra/testbench: ^11.0`), `sloukapetr/bank-core-laravel-package: dev-main` (alias `1.0.x-dev`; `^1.0` se proti aktuálnímu path checkoutu nevyřeší, protože `minimum-stability` je `stable`). CI na PHP 8.3 a 8.5. Vydané verze: `1.0.0`. SemVer.
 
 Rozhodnutí Petra (20. 11. 2026): **vlastní parsery**, žádná závislost na cizích parserech výpisů (např. `webwingscz/bank-statements` jen jako inspirace, kód nekopírovat).
 

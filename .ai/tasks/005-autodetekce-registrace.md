@@ -17,7 +17,7 @@ Aplikace zavolá `Bank::parse($obsah)` a dostane výpisy bez ohledu na formát. 
 ## Hotovo když
 - `composer test`, `composer validate --strict`, `vendor/bin/pint --test` projdou.
 - Tabulka z kroku 4 je ve shrnutí a všechny vzorky, které banka vydala jako konzistentní, mají `isBalanced = true`.
-- Porovnání Fio: pohyby stejného výpisu z GPC, CAMT, MT940 a JSON (z `fio-laravel-package` fixture) mají stejné částky a VS; do shrnutí napiš, zda se shodují i ID pohybů (`externalId`) – to rozhoduje o deduplikaci API vs. výpis v aplikaci.
+- Porovnání Moneta: pohyby stejného výpisu z GPC (všech variant) a XML mají stejné částky a VS; do shrnutí napiš, zda se shoduje reference banky s `entryReference` z Moneta API (pokud máš JSON výpis z API) – to rozhoduje o deduplikaci API vs. výpis v aplikaci. Stejné porovnání pro Fio až s reálnými vzorky.
 
 ## Po dokončení
 Stav do `.ai/tasks/README.md`, CHANGELOG, shrnutí, necommitovat.

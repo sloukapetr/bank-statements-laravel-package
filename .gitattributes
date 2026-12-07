@@ -16,3 +16,4 @@
 /.cursor export-ignore
 /AGENTS.md export-ignore
 /RELEASE_* export-ignore
+/tools export-ignore
