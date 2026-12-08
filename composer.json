@@ -18,15 +18,6 @@
         "issues": "https://github.com/sloukapetr/bank-statements-laravel-package/issues",
         "source": "https://github.com/sloukapetr/bank-statements-laravel-package"
     },
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../bank-core-laravel-package",
-            "options": {
-                "symlink": true
-            }
-        }
-    ],
     "require": {
         "php": "^8.3",
         "ext-dom": "*",
@@ -34,7 +25,7 @@
         "ext-libxml": "*",
         "ext-mbstring": "*",
         "illuminate/support": "^13.0",
-        "sloukapetr/bank-core-laravel-package": "dev-main"
+        "sloukapetr/bank-core-laravel-package": "^1.0"
     },
     "require-dev": {
         "laravel/pint": "^1.0",

@@ -23,7 +23,7 @@ Registration order is CAMT.053, MT940, GPC. `config/bank-statements.php` replace
 - GPC `externalId` is null. CAMT uses `AcctSvcrRef`. Fio MT940 uses the id after `//`.
 - GPC is CZK only. Two-digit years use 1970–2069.
 - CAMT versions other than `001.02` are rejected. The ISO XSD is not in the repository, so fixture validation against the schema is skipped until `xsd/camt.053.001.02.xsd` is added.
-- `Bank::parse()` needs `sloukapetr/bank-core-laravel-package` `dev-main` until that package is on Packagist at `1.0.0` and this constraint can move back to `^1.0`.
+- `Bank::parse()` needs `sloukapetr/bank-core-laravel-package` `^1.0`.
 
 ## Install
 

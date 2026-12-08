@@ -6,23 +6,11 @@ It does not store files, pair payments, or call a bank.
 
 ## Installation
 
-`sloukapetr/bank-core-laravel-package` is not on Packagist yet. This package requires `dev-main` (the `1.0.x-dev` alias). `^1.0` does not resolve while Composer’s `minimum-stability` is `stable` and the core checkout is `dev-main`.
-
-```json
-{
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../bank-core-laravel-package",
-            "options": { "symlink": true }
-        }
-    ],
-    "require": {
-        "sloukapetr/bank-statements-laravel-package": "dev-main",
-        "sloukapetr/bank-core-laravel-package": "dev-main"
-    }
-}
+```bash
+composer require sloukapetr/bank-statements-laravel-package
 ```
+
+`sloukapetr/bank-core-laravel-package` `^1.0` is installed with it.
 
 Laravel discovers `SloukaPetr\BankStatements\BankStatementsServiceProvider`.
 
