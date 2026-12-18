@@ -32,3 +32,10 @@ Výpis MT940 (STA) se převede na `list<Statement>` jádra; české údaje z `:8
 
 ## Po dokončení
 Stav do `.ai/tasks/README.md`, CHANGELOG, shrnutí, necommitovat.
+
+## Zpráva pro Clauda
+_Doplněno zpětně 18. 12. 2026._
+- **Stav:** done
+- **Co je hotové:** Výpis MT940 (STA) se převede na list<Statement> jádra; české údaje z :86: (VS, KS, SS, protiúčet, zpráva) se rozeberou podle banky.
+- **Odchylky:** nesoulad — stav v README je done, commit `^004:` v gitu není (doplněno zpětně)
+- **Commit:** nenalezen

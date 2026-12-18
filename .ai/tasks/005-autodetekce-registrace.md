@@ -21,3 +21,10 @@ Aplikace zavolá `Bank::parse($obsah)` a dostane výpisy bez ohledu na formát. 
 
 ## Po dokončení
 Stav do `.ai/tasks/README.md`, CHANGELOG, shrnutí, necommitovat.
+
+## Zpráva pro Clauda
+_Doplněno zpětně 18. 12. 2026._
+- **Stav:** done
+- **Co je hotové:** Aplikace zavolá Bank::parse($obsah) a dostane výpisy bez ohledu na formát. Parsery jsou ověřené na všech vzorcích od Petra.
+- **Odchylky:** nesoulad — stav v README je done, commit `^005:` v gitu není (doplněno zpětně)
+- **Commit:** nenalezen

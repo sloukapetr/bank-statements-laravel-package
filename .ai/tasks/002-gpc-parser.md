@@ -35,3 +35,10 @@ Výpis ve formátu GPC (ABO) z kterékoli podporované banky se převede na `lis
 
 ## Po dokončení
 Stav do `.ai/tasks/README.md`, CHANGELOG, shrnutí (vč. zjištění o `externalId` v GPC), necommitovat.
+
+## Zpráva pro Clauda
+_Doplněno zpětně 18. 12. 2026._
+- **Stav:** done
+- **Co je hotové:** Výpis ve formátu GPC (ABO) z kterékoli podporované banky se převede na list<Statement> jádra se správnými znaménky, symboly a zůstatky.
+- **Odchylky:** nesoulad — stav v README je done, commit `^002:` v gitu není (doplněno zpětně)
+- **Commit:** nenalezen

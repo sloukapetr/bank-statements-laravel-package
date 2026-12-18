@@ -31,3 +31,10 @@ XML výpis CAMT.053 (národní formát ČBA a jeho bankovní varianty) se převe
 
 ## Po dokončení
 Stav do `.ai/tasks/README.md`, CHANGELOG, shrnutí, necommitovat.
+
+## Zpráva pro Clauda
+_Doplněno zpětně 18. 12. 2026._
+- **Stav:** done
+- **Co je hotové:** XML výpis CAMT.053 (národní formát ČBA a jeho bankovní varianty) se převede na list<Statement> jádra včetně symbolů a reference banky.
+- **Odchylky:** nesoulad — stav v README je done, commit `^003:` v gitu není (doplněno zpětně)
+- **Commit:** nenalezen
